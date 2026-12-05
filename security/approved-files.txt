@@ -1,0 +1,9 @@
+README.md
+EVIDENCE.md
+security/Scan-ApprovedFiles.ps1
+security/approved-files.txt
+upstream-issues/comment-auth-61093.md
+upstream-issues/comment-windows-setup-63716.md
+upstream-issues/issue-auth-draft.md
+upstream-issues/issue-notification-draft.md
+upstream-issues/issue-windows-setup-draft.md
